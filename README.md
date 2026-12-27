@@ -1,5 +1,9 @@
 # Forex Steady Momentum
 
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/mhmadrfqh-fps/predicted-forex-bot/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/mhmadrfqh-fps/predicted-forex-bot/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
 A conservative live forex bot for the make.fun `predicted-forex-week-01`
 race on predicted.gg, scored by annualized MPPM at gamma = 10 over five
 forex trading days. At that risk aversion variance is punished hard and
